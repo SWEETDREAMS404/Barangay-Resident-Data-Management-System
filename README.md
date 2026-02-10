@@ -170,7 +170,7 @@ phpMyAdmin (optional, for database management)
 
 Step 1: Clone or Download
 bash# Clone the repository
-git clone https://github.com/yourusername/barangay-system.git
+git clone https://github.com/sweetdremas404/barangay-system.git
 
 # Or download and extract the ZIP file
 Step 2: Move to Web Directory
